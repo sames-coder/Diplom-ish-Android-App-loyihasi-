@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "355525079682",
+    "project_id": "uzpost-6bede",
+    "storage_bucket": "uzpost-6bede.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:355525079682:android:8c6263aa84d0bb5d597a9b",
+        "android_client_info": {
+          "package_name": "dev.samandar.uzpost"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqR2N-UNgtmabBrnEJ8TR5QcyTc7q7ryA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
